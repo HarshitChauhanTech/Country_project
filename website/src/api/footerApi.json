@@ -1,0 +1,17 @@
+[
+    {
+      "icon": "MdPlace",
+      "title": "Find us",
+      "details": "Dawarahat, Uttrakhand"
+    },
+    {
+      "icon": "IoCallSharp",
+      "title": "Call us",
+      "details": "19734XYZ"
+    },
+    {
+      "icon": "TbMailPlus",
+      "title": "Mail us",
+      "details": "contact@gmail.com"
+    }
+  ]
